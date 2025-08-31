@@ -16,11 +16,6 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class MessageService {
-    public static final String AWS_ACCESS_KEY_ID = "aws.accessKeyId";
-    public static final String AWS_SECRET_KEY = "aws.secretKey";
-   
-    
-    
     
     public String sendMessage(Customer user){
         MessageService myClient =new MessageService();
