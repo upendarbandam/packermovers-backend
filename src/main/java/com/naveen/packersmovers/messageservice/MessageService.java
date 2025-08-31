@@ -18,12 +18,11 @@ import org.springframework.stereotype.Component;
 public class MessageService {
     public static final String AWS_ACCESS_KEY_ID = "aws.accessKeyId";
     public static final String AWS_SECRET_KEY = "aws.secretKey";
-
-    static {
+     static {
         System.setProperty(AWS_ACCESS_KEY_ID, "AKIA6H74GJPWVDDVPDUK");
         System.setProperty(AWS_SECRET_KEY, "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");
-
     }
+    
     
     
     public String sendMessage(Customer user){
